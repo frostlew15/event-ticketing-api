@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@gmail.com"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Music Festival",
+      "venue": "Nairobi",
+      "date": "2027-01-20",
+      "price": 1500,
+      "capacity": 100
+    },
+    {
+      "id": 2,
+      "title": "Tech Conference",
+      "venue": "Nyeri",
+      "date": "2027-02-15",
+      "price": 2000,
+      "capacity": 50
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "userId": 1,
+      "eventId": 1,
+      "quantity": 2,
+      "status": "booked"
+    }
+  ]
+}
